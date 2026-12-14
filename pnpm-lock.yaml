@@ -22,14 +22,14 @@ importers:
         specifier: 6.14.0
         version: 6.14.0(magicast@0.5.5)(supports-color@10.2.2)(yaml@2.9.0)
       '@oxc-minify/binding-win32-x64-msvc':
-        specifier: ^0.161.0
-        version: 0.161.0
+        specifier: ^0.162.0
+        version: 0.162.0
       '@oxc-parser/binding-win32-x64-msvc':
-        specifier: ^0.161.0
-        version: 0.161.0
+        specifier: ^0.162.0
+        version: 0.162.0
       '@oxc-transform/binding-win32-x64-msvc':
-        specifier: ^0.161.0
-        version: 0.161.0
+        specifier: ^0.162.0
+        version: 0.162.0
       '@pinia/nuxt':
         specifier: 0.11.3
         version: 0.11.3(magicast@0.5.5)(pinia@3.0.4(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))
@@ -790,8 +790,8 @@ packages:
   '@nuxtjs/tailwindcss@6.14.0':
     resolution: {integrity: sha512-30RyDK++LrUVRgc2A85MktGWIZoRQgeQKjE4CjjD64OXNozyl+4ScHnnYgqVToMM6Ch2ZG2W4wV2J0EN6F0zkQ==}
 
-  '@oxc-minify/binding-win32-x64-msvc@0.161.0':
-    resolution: {integrity: sha512-J6vPuos4fC8fgyIp9nrzvn88F1fsuR3XlzrkJGGHvfVElT9SfUCx/jr0zo6r+LvydLoyzZ0UtDvxeL1rHXoA4Q==}
+  '@oxc-minify/binding-win32-x64-msvc@0.162.0':
+    resolution: {integrity: sha512-+9DvjR+EHxdlpQJxMRPB+hfOwlslXayvptFXDRg0z0wEdw8V1+d7qUUAFMWs/Uprvu1Z9YC/RFZsPQmA4AgKMg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
@@ -923,8 +923,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@oxc-parser/binding-win32-x64-msvc@0.161.0':
-    resolution: {integrity: sha512-XbGwtNTFWtTn6s5O+PQgDlht4JSfcdb35LVI4Dx5qug92C1r9KcFd/gy1/w9Z3w/+UyGp8Fnl8Y5dYLNHrtGTQ==}
+  '@oxc-parser/binding-win32-x64-msvc@0.162.0':
+    resolution: {integrity: sha512-vSzAKruc1NWf6JFqxGIf41k+qh/0fuuYgCp4ZGMcHnuoJ8XeUqccImhbwcT777I6vZ/6gUzOj0VdmSf0PwclKg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
@@ -935,8 +935,8 @@ packages:
   '@oxc-project/types@0.160.0':
     resolution: {integrity: sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==}
 
-  '@oxc-transform/binding-win32-x64-msvc@0.161.0':
-    resolution: {integrity: sha512-Tcr7SegFdnaidXTgC4W1yfnlMm9fR7dDvgR0ppBMmsV3qMU97QcD5AAQ4pcuf/qY4eb4QkRUOC+Vr4l+3UiAoQ==}
+  '@oxc-transform/binding-win32-x64-msvc@0.162.0':
+    resolution: {integrity: sha512-4leua2qdxg3yPb+Z4lEoCPxmgZ05ewiLZft6XqNBMJjsrw/gz/YNr3n+JhzaFoQh57XsFtUjQCZXtgCXa9hmpQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
@@ -5578,7 +5578,7 @@ snapshots:
       - tsx
       - yaml
 
-  '@oxc-minify/binding-win32-x64-msvc@0.161.0': {}
+  '@oxc-minify/binding-win32-x64-msvc@0.162.0': {}
 
   '@oxc-parser/binding-android-arm-eabi@0.140.0':
     optional: true
@@ -5644,14 +5644,14 @@ snapshots:
   '@oxc-parser/binding-win32-x64-msvc@0.140.0':
     optional: true
 
-  '@oxc-parser/binding-win32-x64-msvc@0.161.0': {}
+  '@oxc-parser/binding-win32-x64-msvc@0.162.0': {}
 
   '@oxc-project/types@0.140.0':
     optional: true
 
   '@oxc-project/types@0.160.0': {}
 
-  '@oxc-transform/binding-win32-x64-msvc@0.161.0': {}
+  '@oxc-transform/binding-win32-x64-msvc@0.162.0': {}
 
   '@parcel/watcher-android-arm64@2.5.6':
     optional: true
